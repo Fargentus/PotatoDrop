@@ -1,1 +1,85 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D Конфігуратор ПК — PotatoDrop</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header" id="site-header"></header>
 
+  <main class="container">
+    <div class="config-layout">
+      <!-- Ліва колонка: 3D сцена та стрес-тест -->
+      <div class="viewport-card">
+        <div id="canvas-wrapper">
+          <div class="viewport-overlay-top">
+            <span class="badge">3D Live Preview • Обертай мишею</span>
+            <div style="display:flex; gap:8px;">
+              <button class="btn btn-secondary btn-sm" id="toggle-glass-btn">Зняти скло</button>
+              <button class="btn btn-secondary btn-sm" id="toggle-rgb-btn">RGB Режим</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="viewport-controls">
+          <span style="font-size:0.84rem; color:var(--muted);" id="stress-status">
+            Готовий до симуляції навантаження
+          </span>
+          <button class="btn btn-cyan btn-sm" id="stress-test-btn">Запустити тест потужності</button>
+        </div>
+
+        <div class="telemetry-panel">
+          <div style="display:flex; justify-content:space-between; font-size:0.8rem; color:var(--muted);">
+            <span>Телеметрія в реальному часі</span>
+            <span class="font-mono">OCCT SIMULATOR v2.6</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="stress-progress"></div>
+          </div>
+
+          <div class="telemetry-grid">
+            <div class="tele-box">
+              <div class="tele-label">Температура CPU</div>
+              <div class="tele-val" id="tele-cpu-temp">41°C</div>
+            </div>
+            <div class="tele-box">
+              <div class="tele-label">Температура GPU</div>
+              <div class="tele-val" id="tele-gpu-temp">44°C</div>
+            </div>
+            <div class="tele-box">
+              <div class="tele-label">Енергоспоживання</div>
+              <div class="tele-val" id="tele-watts">360 / 750W</div>
+            </div>
+            <div class="tele-box">
+              <div class="tele-label">Прогноз CS2</div>
+              <div class="tele-val" style="color:var(--accent);" id="tele-fps">407 FPS</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Права колонка: вибір комплектуючих -->
+      <div class="parts-panel">
+        <div id="parts-container"></div>
+
+        <div class="checkout-bar">
+          <div>
+            <div style="font-size:0.78rem; color:var(--muted);">Вартість збірки + налаштування:</div>
+            <div class="price" id="total-build-price">0 ₴</div>
+          </div>
+          <button class="btn btn-primary" id="add-custom-build-btn">Додати в кошик</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/builder3d.js"></script>
+</body>
+</html>
