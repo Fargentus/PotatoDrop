@@ -1,1 +1,86 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PotatoDrop — Дропни свою картоплю</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header" id="site-header"></header>
 
+  <main class="container">
+    <section class="hero">
+      <div>
+        <span class="badge">⚡ Збірка за 48 годин • Стрес-тест 24 год</span>
+        <h1>Дропни свою <span>картоплю.</span> Переходь на чистий FPS.</h1>
+        <p>
+          Готові ігрові збірки без переплат за повітря та інтерактивний 3D-конфігуратор,
+          де ти можеш зібрати ПК по гвинтиках і перевірити його потужність до покупки.
+        </p>
+        <div class="hero-actions">
+          <a href="configurator.html" class="btn btn-primary">Зібрати в 3D</a>
+          <a href="catalog.html" class="btn btn-secondary">Готові збірки</a>
+        </div>
+      </div>
+
+      <div class="hero-showcase">
+        <div class="build-tier">Флагман тижня • Кібер-Бульба</div>
+        <h3 style="font-size:1.6rem;">PotatoDrop Overlord</h3>
+        <p style="color:var(--muted); font-size:0.9rem; margin-top:6px;">
+          Ryzen 7 7800X3D • RTX 4080 Super • 64GB DDR5 • 360mm AIO
+        </p>
+        <div class="fps-ticker">
+          <span>S.T.A.L.K.E.R. 2 (2K Epic)</span>
+          <strong style="color:var(--green);">148 FPS</strong>
+        </div>
+        <div class="fps-ticker" style="margin-top:10px;">
+          <span>CS2 Competitive</span>
+          <strong style="color:var(--cyan);">580 FPS</strong>
+        </div>
+        <div style="margin-top:20px; display:flex; justify-content:space-between; align-items:center;">
+          <span class="price">92 000 ₴</span>
+          <a href="configurator.html?preset=cyber-bulba" class="btn btn-cyan btn-sm">Оглянути в 3D →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="grid-3">
+        <div class="card">
+          <div class="badge">01 • Кабель-менеджмент</div>
+          <h3 style="margin:14px 0 8px;">Ідеально всередині</h3>
+          <p style="color:var(--muted); font-size:0.9rem;">Жодних «спагеті» з дротів. Кожен кабель укладений під лінійку для максимального продуву.</p>
+        </div>
+        <div class="card">
+          <div class="badge">02 • OCCT + FurMark</div>
+          <h3 style="margin:14px 0 8px;">24 години тестувань</h3>
+          <p style="color:var(--muted); font-size:0.9rem;">Перед відправкою ганяємо кожен ПК під 100% навантаженням і кладемо звіт температур у коробку.</p>
+        </div>
+        <div class="card">
+          <div class="badge">03 • Доставка</div>
+          <h3 style="margin:14px 0 8px;">Бронебокс по Україні</h3>
+          <p style="color:var(--muted); font-size:0.9rem;">Фіксуємо відеокарту спіненим поліетиленом всередині корпусу — доїде цілим у будь-яке місто.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <h2>Популярні збірки</h2>
+          <p>Перевірені конфігурації під будь-який бюджет</p>
+        </div>
+        <a href="catalog.html" class="btn btn-secondary">Усі збірки →</a>
+      </div>
+      <div class="grid-3" id="popular-builds"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/catalog.js"></script>
+</body>
+</html>
