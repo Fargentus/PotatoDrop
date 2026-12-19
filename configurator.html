@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Конфігуратор ПК — PotatoDrop</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header" id="site-header"></header>
+
+  <main class="container">
+    <section class="section-head" style="padding-top:42px;">
+      <div>
+        <span class="badge">Створи свій ПК</span>
+        <h1 style="margin-top:10px;">Простий конфігуратор</h1>
+        <p>Обери комплектуючі та одразу побачиш приблизну вартість збірки.</p>
+      </div>
+    </section>
+
+    <section class="simple-config">
+      <div class="config-card">
+        <h2>Комплектуючі</h2>
+        <p style="color:var(--muted);margin-top:8px;">Вибери деталі для свого майбутнього комп'ютера.</p>
+        <div class="config-fields">
+          <div class="config-field"><label for="cpu">Процесор</label><select id="cpu"></select></div>
+          <div class="config-field"><label for="gpu">Відеокарта</label><select id="gpu"></select></div>
+          <div class="config-field"><label for="ram">Оперативна пам'ять</label><select id="ram"></select></div>
+          <div class="config-field"><label for="storage">SSD накопичувач</label><select id="storage"></select></div>
+          <div class="config-field"><label for="board">Материнська плата</label><select id="board"></select></div>
+          <div class="config-field"><label for="psu">Блок живлення</label><select id="psu"></select></div>
+        </div>
+        <p class="config-note">Ціни демонстраційні. Перед купівлею потрібно додатково перевірити сумісність комплектуючих.</p>
+      </div>
+
+      <aside class="config-card config-summary">
+        <span class="badge">Твоя збірка</span>
+        <h2 style="margin-top:14px;">Підсумок</h2>
+        <div class="summary-total" id="total-price">0 ₴</div>
+        <div id="build-summary"></div>
+        <button class="btn btn-primary" id="add-build" style="width:100%;margin-top:22px;">Додати в кошик</button>
+        <p class="config-note">Це навчальна демонстрація підбору ПК, а не реальний розрахунок продуктивності.</p>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/configurator.js"></script>
+</body>
+</html>

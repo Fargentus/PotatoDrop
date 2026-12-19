@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Каталог збірок — PotatoDrop</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header" id="site-header"></header>
+
+  <main class="container section">
+    <div class="section-head">
+      <div>
+        <span class="badge">Готові рішення</span>
+        <h1 style="margin-top:10px;">Лінійка ПК PotatoDrop</h1>
+        <p>Обирай готову збірку або натискай «Налаштувати», щоб змінити деталі під себе.</p>
+      </div>
+    </div>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">Усі моделі</button>
+      <button class="filter-btn" data-filter="budget">Анти-Картопля (Бюджет)</button>
+      <button class="filter-btn" data-filter="optimal">Фрі Turbo (2K Геймінг)</button>
+      <button class="filter-btn" data-filter="work">Пюрешка Silent (Робота)</button>
+      <button class="filter-btn" data-filter="ultra">Кібер-Бульба (4K Ultra)</button>
+    </div>
+
+    <div class="catalog-toolbar">
+      <input id="catalog-search" type="search" placeholder="Пошук за назвою, процесором або відеокартою…" aria-label="Пошук збірок">
+      <select id="catalog-sort" aria-label="Сортування">
+        <option value="default">Рекомендовані</option><option value="price-up">Спочатку дешевші</option><option value="price-down">Спочатку дорожчі</option>
+      </select>
+    </div>
+    <div class="grid-2" id="catalog-grid"></div>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/catalog.js"></script>
+</body>
+</html>
