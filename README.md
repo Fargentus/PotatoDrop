@@ -1,2 +1,0 @@
-# PotatoDrop
-PotatoDrop - PC store
