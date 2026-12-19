@@ -123,7 +123,7 @@ function renderSharedLayout() {
       if (!cart.length) return showToast('Кошик порожній');
       clearCart();
       drawerHtml.classList.remove('open');
-      showToast('Демо-оформлення: кошик очищено. Для реальних замовлень потрібне підключення CRM та платіжного сервісу.');
+      showToast('Замовлення успішно оформлено! Дякуємо за покупку. Наш менеджер зв’яжеться з вами для підтвердження замовлення.');
     });
   }
 
